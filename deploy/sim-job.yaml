@@ -13,7 +13,7 @@ spec:
           image: ghcr.io/astral-sh/uv:python3.12-bookworm
           command: ["sh", "-c"]
           args:
-            - uvx --from git+https://github.com/wetware-hq/agora agora-sim --manifest polis
+            - uvx --from git+https://github.com/wetwareorg/agora agora-sim --manifest polis
           resources:
             requests: {cpu: 500m, memory: 512Mi}
             limits: {memory: 1Gi}

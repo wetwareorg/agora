@@ -1,4 +1,4 @@
-"""The board as a `tmap1` tensor map of kind `board` (wetware-hq/web contract §14).
+"""The board as a `tmap1` tensor map of kind `board` (wetwareorg/web contract §14).
 
 The multigraph `Hub.edges()` becomes one adjacency tensor: `adjacency[k, i, j]` counts the
 live edges of kind `KINDS[k]` from `fid[i]` to `fid[j]`. Names are ascending, dtypes are
