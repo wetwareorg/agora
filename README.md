@@ -49,7 +49,7 @@ uv run pytest
 
 ## Tensor map
 
-`agora.tensor.board_map(hub)` is the board as a `tmap1` tensor map of kind `board`, the stack's universal tensor form ([wetware-hq/web](https://github.com/wetware-hq/web) contract §14). `sha256` of the bytes is the board's tensor root.
+`agora.tensor.board_map(hub)` is the board as a `tmap1` tensor map of kind `board`, the stack's universal tensor form ([wetwareorg/web](https://github.com/wetwareorg/web) contract §14). `sha256` of the bytes is the board's tensor root.
 
 | Tensor | dtype | Shape | Value |
 |---|---|---|---|
